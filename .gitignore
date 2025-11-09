@@ -1,0 +1,34 @@
+.idea/
+*.iml
+.DS_Store
+
+# Maven / Java
+target/
+*.class
+*.jar
+*.war
+*.ear
+dependency-reduced-pom.xml
+
+# Logs
+logs/
+*.log
+
+# OS files
+.vscode/
+
+# IntelliJ
+out/
+
+# local maven wrapper/tools
+tools/
+
+# Database
+*.db
+
+# macOS
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
